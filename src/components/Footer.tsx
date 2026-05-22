@@ -15,7 +15,7 @@ export default function Footer({ company, year }: FooterProps) {
       © {year} {company}
 
 
-      <h3>Información</h3>
+      <h3>Información, PRUEBA DE CAMBIO</h3>
 
       <p>
         <strong>Ciudad:</strong> {user.city} <strong>Carrera:</strong> {user.career} <strong>Email:</strong> {user.email}
